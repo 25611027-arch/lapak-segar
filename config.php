@@ -14,7 +14,7 @@ const WA_NOMOR    = '6281234567890';   // format internasional, tanpa + atau 0 d
 const INSTAGRAM   = 'https://instagram.com/';
 
 // URL Web App Google Apps Script (berakhiran /exec). Lihat README.md langkah 3.
-const SCRIPT_URL  = 'GANTI_DENGAN_URL_WEB_APP_ANDA';
+const SCRIPT_URL  = 'https://script.google.com/macros/s/AKfycbwktwS2ZBBa1UhJIS4BpVriM0oS5JjbxgfpukUhea-G0T8O9XrEqoTx6w05oXtrQ_Fp/exec';
 
 // Batas jumlah pesanan per transaksi
 const MIN_KG   = 0.5;   // produk per kg: kelipatan 0,5
